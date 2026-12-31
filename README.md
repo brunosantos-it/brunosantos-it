@@ -1,61 +1,33 @@
 <p align="center">
-  <a href="https://brunosantos-it.github.io">
-    <img src="assets/banner.svg" width="100%" alt="Bruno Santos, Analista de Infraestrutura. Microsoft 365, identidade, redes e segurança.">
-  </a>
+  <a href="https://brunosantos-it.github.io"><img src="assets/banner.svg" width="100%" alt="Bruno Santos, Analista de Infraestrutura na Trino Pagamentos, São Paulo"></a>
 </p>
 
 <p align="center">
   <a href="https://brunosantos-it.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-4F8EF7?style=for-the-badge" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/brunosantos-it"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:bruno.silva1608@gmail.com"><img src="https://img.shields.io/badge/E--mail-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:bruno.silva1608@gmail.com"><img src="https://img.shields.io/badge/E--mail-1F2A3A?style=for-the-badge" alt="E-mail"></a>
 </p>
 
-## Sobre
+Cuido da infraestrutura de TI da **Trino Pagamentos**: Microsoft 365, acessos, servidores, redes e suporte. São mais de 4 anos em ambientes corporativos, com passagem por uma operação que atendia cerca de 40 empresas e 350 usuários.
 
-Analista de Infraestrutura na **Trino Pagamentos**, em São Paulo, com mais de 4 anos em ambientes corporativos de TI. Cuido de Microsoft 365, acessos, servidores, redes e suporte: o que a operação precisa para funcionar todos os dias.
+Hoje curso pós-graduação em **Segurança da Informação** e estou aberto a oportunidades em infraestrutura, cloud e segurança.
 
-- **Agora:** infraestrutura na Trino Pagamentos e pós-graduação em Segurança da Informação na FMU
-- **Antes:** ambiente multicliente com cerca de 40 empresas, 350 usuários e mais de 1.000 chamados atendidos
-- **Idiomas:** português nativo e inglês avançado
-- **Aberto a oportunidades** em Infraestrutura, Cloud, Microsoft 365 e Segurança
+## O que eu faço
 
-## Tecnologias
+<p align="center">
+  <img src="assets/card-cloud.svg" width="410" alt="Cloud e colaboração: Microsoft 365, SharePoint, Teams e Google Workspace">
+  <img src="assets/card-identidade.svg" width="410" alt="Identidade e acesso: Entra ID, Active Directory, MFA, GPO e permissões">
+  <img src="assets/card-redes.svg" width="410" alt="Redes e segurança: Ubiquiti, pfSense, VPN, DNS, DHCP e endpoints">
+  <img src="assets/card-operacao.svg" width="410" alt="Servidores e operação: Windows Server, Zabbix, Tactical RMM e inventário">
+</p>
 
-| Área | Ferramentas e práticas |
-| :--- | :--- |
-| **Cloud e colaboração** | Microsoft 365 · SharePoint · OneDrive · Teams · Outlook · Google Workspace |
-| **Identidade e acesso** | Entra ID (Azure AD) · Active Directory · GPO · MFA · licenças e permissões |
-| **Redes e segurança** | Ubiquiti · pfSense · LAN/WAN · DNS · DHCP · VPN · Bitdefender · Kaspersky |
-| **Servidores e operação** | Windows Server · Zabbix · Tactical RMM · Milvus · inventário de ativos · SLA |
-| **Complementar** | HTML · CSS · JavaScript · Python · Git · WordPress |
+## Portfólio
 
-## Experiência
+<p align="center">
+  <a href="https://brunosantos-it.github.io"><img src="assets/portfolio.png" width="100%" alt="Abrir o portfólio: experiência, formação e contato, em português e inglês"></a>
+</p>
 
-| Período | Cargo | Empresa |
-| :--- | :--- | :--- |
-| Out/2026 – atual | **Analista de Infraestrutura** | Trino Pagamentos |
-| Nov/2024 – Out/2026 | **Analista de Suporte Técnico** | ITICOM Tecnologia |
-| Out/2022 – Nov/2024 | **Assistente de TI** | Instituto Nacional de Educação a Distância |
-
-Detalhes de cada função no [portfólio](https://brunosantos-it.github.io).
-
-## Formação e certificações
-
-| Período | Curso | Instituição |
-| :--- | :--- | :--- |
-| Em andamento | **Pós-graduação em Segurança da Informação** | FMU \| FIAM-FAAM |
-| 2024 – 2026 | **Análise e Desenvolvimento de Sistemas** | FMU \| FIAM-FAAM |
-| Jun/2026 | **Introdução à Cibersegurança** | Cisco Networking Academy |
-| Abr/2024 | **Algoritmos e Lógica de Programação** | Udemy |
-
-## Projetos
-
-| Projeto | Sobre | Tecnologias |
-| :--- | :--- | :--- |
-| [**Portfólio**](https://github.com/brunosantos-it/brunosantos-it.github.io) | Site profissional em português e inglês, sem dependências de build | HTML · CSS · JavaScript |
-| **DevBurguerApp** | Aplicativo de pedidos com banco de dados local, feito em grupo na faculdade (repositório privado) | Flutter · Dart · Hive |
-
-<br>
+## Atividade
 
 <p align="center">
   <picture>
