@@ -1,78 +1,61 @@
-<h1 align="center">Bruno da Silva Santos</h1>
-
 <p align="center">
-  Analista de Infraestrutura &amp; Suporte Técnico &nbsp;·&nbsp; Service Desk &nbsp;·&nbsp; Microsoft 365 &amp; Identity<br>
-  Redes &amp; Segurança &nbsp;·&nbsp; IT Infrastructure &amp; Operations
-</p>
-
-<p align="center">
-  São Paulo, Brasil
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/brunosantos-it">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:bruno.silva1608@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-24292F?style=flat-square&logo=gmail&logoColor=white" alt="E-mail">
+  <a href="https://brunosantos-it.github.io">
+    <img src="assets/banner.svg" width="100%" alt="Bruno Santos, Analista de Infraestrutura. Microsoft 365, identidade, redes e segurança.">
   </a>
 </p>
 
----
+<p align="center">
+  <a href="https://brunosantos-it.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-4F8EF7?style=for-the-badge" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/brunosantos-it"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:bruno.silva1608@gmail.com"><img src="https://img.shields.io/badge/E--mail-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
 ## Sobre
 
-Profissional de TI com cerca de 4 anos de experiência em suporte técnico e infraestrutura corporativa.
+Analista de Infraestrutura na **Trino Pagamentos**, em São Paulo, com mais de 4 anos em ambientes corporativos de TI. Cuido de Microsoft 365, acessos, servidores, redes e suporte: o que a operação precisa para funcionar todos os dias.
 
-Atuo em ambiente multicliente com cerca de **40 empresas** e **350 usuários**, administrando Microsoft 365, Entra ID (Azure AD), Google Workspace, Active Directory, Windows Server, redes e segurança da informação. Mais de **1.000 chamados** atendidos, com gestão de incidentes por criticidade e forte aderência a SLA.
+- **Agora:** infraestrutura na Trino Pagamentos e pós-graduação em Segurança da Informação na FMU
+- **Antes:** ambiente multicliente com cerca de 40 empresas, 350 usuários e mais de 1.000 chamados atendidos
+- **Idiomas:** português nativo e inglês avançado
+- **Aberto a oportunidades** em Infraestrutura, Cloud, Microsoft 365 e Segurança
 
-Formado em Análise e Desenvolvimento de Sistemas, inglês avançado. Foco em estabilidade operacional, continuidade de serviços e evolução técnica em ambientes enterprise.
+## Tecnologias
 
----
-
-## Stack técnica
-
-<p>
-  <img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat-square&logo=microsoft365&logoColor=white" alt="Microsoft 365">
-  <img src="https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Entra ID">
-  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Active Directory">
-  <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Server">
-  <img src="https://img.shields.io/badge/Google%20Workspace-1A73E8?style=flat-square&logo=google&logoColor=white" alt="Google Workspace">
-  <img src="https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white" alt="pfSense">
-  <img src="https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white" alt="Zabbix">
-</p>
-
-| Área | Tecnologias e práticas |
+| Área | Ferramentas e práticas |
 | :--- | :--- |
-| **Cloud & Colaboração** | Microsoft 365 · Entra ID (Azure AD) · SharePoint · OneDrive · Microsoft Teams · Outlook · Google Workspace |
-| **Identidade & Acesso** | Gestão de usuários, grupos, permissões, licenças, políticas de senha, MFA e compartilhamentos |
-| **Infraestrutura & Servidores** | Active Directory · Windows Server 2016 · GPO · administração de sistemas Windows, servidores e estações |
-| **Redes & Segurança** | LAN/WAN · DNS · DHCP · VPN · firewall (pfSense) · switches · roteadores · access points · proteção de endpoints e antivírus corporativo (Bitdefender, Kaspersky) |
-| **Operações & Suporte** | Service Desk · gestão de incidentes · SLA · troubleshooting · atendimento remoto e presencial · Tactical RMM · Milvus · Zabbix |
-| **Hardware & Complementar** | Montagem e manutenção de estações, impressoras, periféricos e ramais PABX · HTML · CSS · JavaScript · Python · Git · WordPress |
-
----
+| **Cloud e colaboração** | Microsoft 365 · SharePoint · OneDrive · Teams · Outlook · Google Workspace |
+| **Identidade e acesso** | Entra ID (Azure AD) · Active Directory · GPO · MFA · licenças e permissões |
+| **Redes e segurança** | Ubiquiti · pfSense · LAN/WAN · DNS · DHCP · VPN · Bitdefender · Kaspersky |
+| **Servidores e operação** | Windows Server · Zabbix · Tactical RMM · Milvus · inventário de ativos · SLA |
+| **Complementar** | HTML · CSS · JavaScript · Python · Git · WordPress |
 
 ## Experiência
 
-**ITICOM Tecnologia** — Analista de Suporte Técnico · Abr/2025 – Atual  
-Ambiente multicliente de aproximadamente 40 empresas e 350 usuários. Administração de Microsoft 365, Google Workspace e Entra ID (Azure AD), gestão de identidade e acesso, monitoramento via Tactical RMM, configuração de firewalls, switches, roteadores e access points, e gestão de incidentes com aderência a SLA.
+| Período | Cargo | Empresa |
+| :--- | :--- | :--- |
+| Out/2026 – atual | **Analista de Infraestrutura** | Trino Pagamentos |
+| Nov/2024 – Out/2026 | **Analista de Suporte Técnico** | ITICOM Tecnologia |
+| Out/2022 – Nov/2024 | **Assistente de TI** | Instituto Nacional de Educação a Distância |
 
-**Instituto Nacional de Educação a Distância** — Assistente de TI · Out/2022 – Nov/2024  
-Sustentação da infraestrutura de TI da instituição. Administração de Active Directory e Windows Server 2016, monitoramento com Zabbix, firewall pfSense, manutenção de estações e impressoras, suporte a PABX Digistar e criação de sites institucionais em WordPress.
-
----
+Detalhes de cada função no [portfólio](https://brunosantos-it.github.io).
 
 ## Formação e certificações
 
-| | |
-| :--- | :--- |
-| **Análise e Desenvolvimento de Sistemas** — Tecnólogo<br>Centro Universitário FMU \| FIAM-FAAM | Jan/2024 – Jul/2026 |
-| **Introdução à Cibersegurança** — Cisco Networking Academy | Jun/2026 |
+| Período | Curso | Instituição |
+| :--- | :--- | :--- |
+| Em andamento | **Pós-graduação em Segurança da Informação** | FMU \| FIAM-FAAM |
+| 2024 – 2026 | **Análise e Desenvolvimento de Sistemas** | FMU \| FIAM-FAAM |
+| Jun/2026 | **Introdução à Cibersegurança** | Cisco Networking Academy |
+| Abr/2024 | **Algoritmos e Lógica de Programação** | Udemy |
 
-**Idiomas:** Português (nativo) · Inglês (avançado)
+## Projetos
 
----
+| Projeto | Sobre | Tecnologias |
+| :--- | :--- | :--- |
+| [**Portfólio**](https://github.com/brunosantos-it/brunosantos-it.github.io) | Site profissional em português e inglês, sem dependências de build | HTML · CSS · JavaScript |
+| [**DevBurguerApp**](https://github.com/brunosantos-it/DevBurguerApp) | Aplicativo de pedidos com banco de dados local, feito em grupo na faculdade | Flutter · Dart · Hive |
+
+<br>
 
 <p align="center">
   <picture>
@@ -80,9 +63,4 @@ Sustentação da infraestrutura de TI da instituição. Administração de Activ
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brunosantos-it/brunosantos-it/output/snake.svg">
     <img alt="Gráfico de contribuições animado" src="https://raw.githubusercontent.com/brunosantos-it/brunosantos-it/output/snake.svg">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/brunosantos-it">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:bruno.silva1608@gmail.com">bruno.silva1608@gmail.com</a>
 </p>

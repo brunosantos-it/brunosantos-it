@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Bruno Santos, Analista de Infraestrutura. Microsoft 365, identidade e acessos, redes, segurança.">
+  <defs>
+    <radialGradient id="a" cx="88%" cy="10%" r="70%"><stop offset="0" stop-color="#4F8EF7" stop-opacity=".30"/><stop offset="1" stop-color="#4F8EF7" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx="5%" cy="100%" r="55%"><stop offset="0" stop-color="#34D399" stop-opacity=".14"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+    <pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+    <clipPath id="c"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="300" fill="#070A0F"/>
+    <rect width="1200" height="300" fill="url(#g)"/>
+    <rect width="1200" height="300" fill="url(#a)"/>
+    <rect width="1200" height="300" fill="url(#b)"/>
+    <g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+      <text x="64" y="136" font-size="66" font-weight="700" letter-spacing="-2" fill="#E8EDF5">Bruno <tspan fill="#7DB0FF">Santos</tspan></text>
+      <text x="66" y="184" font-size="26" fill="#C3CEDF">Analista de Infraestrutura</text>
+    </g>
+    <text x="66" y="228" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="17" fill="#93A3BC">Microsoft 365 · Identidade · Redes · Segurança</text>
+    <g font-family="ui-monospace,Consolas,Menlo,monospace" font-size="16">
+      <rect x="800" y="62" width="336" height="176" rx="14" fill="#0D131C" stroke="#fff" stroke-opacity=".12"/>
+      <g fill="#34D399"><circle cx="826" cy="96" r="4.5"/><circle cx="826" cy="132" r="4.5"/><circle cx="826" cy="168" r="4.5"/><circle cx="826" cy="204" r="4.5"/></g>
+      <g fill="#E8EDF5"><text x="846" y="101">Microsoft 365</text><text x="846" y="137">SharePoint</text><text x="846" y="173">Redes Ubiquiti</text><text x="846" y="209">Servidores</text></g>
+      <g fill="#34D399" text-anchor="end" font-size="14"><text x="1112" y="101">ativo</text><text x="1112" y="137">ativo</text><text x="1112" y="173">ativo</text><text x="1112" y="209">ativo</text></g>
+    </g>
+  </g>
+</svg>
