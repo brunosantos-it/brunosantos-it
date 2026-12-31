@@ -53,7 +53,7 @@ Detalhes de cada função no [portfólio](https://brunosantos-it.github.io).
 | Projeto | Sobre | Tecnologias |
 | :--- | :--- | :--- |
 | [**Portfólio**](https://github.com/brunosantos-it/brunosantos-it.github.io) | Site profissional em português e inglês, sem dependências de build | HTML · CSS · JavaScript |
-| [**DevBurguerApp**](https://github.com/brunosantos-it/DevBurguerApp) | Aplicativo de pedidos com banco de dados local, feito em grupo na faculdade | Flutter · Dart · Hive |
+| **DevBurguerApp** | Aplicativo de pedidos com banco de dados local, feito em grupo na faculdade (repositório privado) | Flutter · Dart · Hive |
 
 <br>
 
